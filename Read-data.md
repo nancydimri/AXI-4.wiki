@@ -3,7 +3,7 @@ The slave sends the data from the requested address to the master on the Read Da
 Slave generates a VALID signal and the master generates a READY signal.  
  There are 7 signals in the read data channel and these are -  
  **1. RVALID**-  
-
+Used to validate the associate the signal in order to pass the valid information.  
 **2. READY** - 
 It is one bit.  
 If READY=1, the master is ready to accept the transaction from the master.
